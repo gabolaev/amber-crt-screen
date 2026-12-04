@@ -20,6 +20,16 @@ git clone https://github.com/gabolaev/amber-crt ~/.vscode/extensions/amber-crt
 
 Reload VS Code and choose **Amber CRT Screen**, **Amber CRT Screen Daylight**, or **Amber CRT Screen Phosphor**.
 
+## Orca
+
+The same three variants ship as an [Orca](https://github.com/stablyai/orca) plugin, with app and matching terminal themes:
+
+```bash
+orca plugin install gabolaev/amber-crt-screen
+```
+
+Then pick a variant under **Settings → Appearance**. The terminal palette is offered alongside it.
+
 ----
 
 ![tva](https://raw.githubusercontent.com/gabolaev/amber-crt-screen/main/img/tva.png)

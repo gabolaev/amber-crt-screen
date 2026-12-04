@@ -1,0 +1,54 @@
+{
+  "manifestVersion": 2,
+  "id": "amber-crt-screen",
+  "name": "Amber CRT Screen",
+  "version": "0.0.1",
+  "execution": "data",
+  "description": "A retro-futurist theme pack with amber CRT, daylight parchment, and phosphor variants for old-school terminal style.",
+  "author": {
+    "name": "George Gabolaev",
+    "url": "https://github.com/gabolaev"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gabolaev/amber-crt-screen",
+  "icon": "img/icon-256.png",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "amber-crt-screen",
+        "title": "Amber CRT Screen",
+        "path": "orca/themes/amber-crt-screen.json"
+      },
+      {
+        "id": "amber-crt-screen-daylight",
+        "title": "Amber CRT Screen Daylight",
+        "path": "orca/themes/amber-crt-screen-daylight.json"
+      },
+      {
+        "id": "amber-crt-screen-phosphor",
+        "title": "Amber CRT Screen Phosphor",
+        "path": "orca/themes/amber-crt-screen-phosphor.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "amber-crt-screen",
+        "title": "Amber CRT Screen",
+        "path": "orca/terminal/amber-crt-screen.json"
+      },
+      {
+        "id": "amber-crt-screen-daylight",
+        "title": "Amber CRT Screen Daylight",
+        "path": "orca/terminal/amber-crt-screen-daylight.json"
+      },
+      {
+        "id": "amber-crt-screen-phosphor",
+        "title": "Amber CRT Screen Phosphor",
+        "path": "orca/terminal/amber-crt-screen-phosphor.json"
+      }
+    ]
+  }
+}
