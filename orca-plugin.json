@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "amber-crt-screen",
   "name": "Amber CRT Screen",
-  "version": "0.0.2",
+  "version": "0.1.5",
   "execution": "data",
   "description": "A retro-futurist theme pack with amber CRT, daylight parchment, and phosphor variants for old-school terminal style.",
   "author": {
